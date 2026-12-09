@@ -103,3 +103,11 @@ On 9 December 2026 the title appeared in each of these places:
 - nmpou repository (yeridu/nmpou, commit 969175b): README now states the article is published (Pediatrics Open Science 2(3):1-13, 2026; doi 10.1542/pedsos.2026-001614; PMID 42979259; PMCID PMC13730214), with APA and BibTeX for the published title, checked against PubMed and Crossref. Code and submitted abstract unchanged.
 - CLAUDE.md: hosting corrected to Cloudflare Pages, publishing commands added, note that git push does not publish, and a rule to read this log before any website update.
 - Cloudflare Pages deployment e6ca1c0b (https://e6ca1c0b.yeridu-com.pages.dev).
+
+**9 December 2026 -- third update (THRIVE-Belize video on the Project page)**
+
+- Added at the bottom of the Project page (content/vision/_index.md, live at yeridu.com/vision/): label "APHA 2026 - Poster flash talk", title "How AI Agents Helped Us Build the THRIVE-Belize Curriculum", authors line, the flash-talk video, a caption (length, narrator, AI-use statement, all taken from the APHA page) and a link to the poster, abstract and accessible handout at https://yeridu.github.io/THRIVE-Belize-APHA2026/.
+- Files: static/project/thrive-belize-apha2026/flash-talk.mp4 (8,407,691 bytes, 4 min 35 s, byte-identical to video/THRIVE-Belize_APHA2026_flash-talk.mp4 in github.com/yeridu/THRIVE-Belize-APHA2026) and poster.jpg (title slide, 1280 x 720, made from that repository's video/poster_frame.png). The video is under 25 MiB, so it is served by Cloudflare Pages directly, not R2.
+- Video size note: the theme limits every video to 400 pixels high, which adds black side bars to 16:9 videos in an 800-pixel column. This video's own style lifts that limit (max-height: none; aspect-ratio: 16 / 9). The other videos on the site were left as they were.
+- Open item: the video has no captions file (WebVTT). Captions for recorded speech are an accessibility standard (WCAG 2.1, criterion 1.2.2); a transcript checked against the narration would be needed to add them.
+- Cloudflare Pages deployment 898cf222 (https://898cf222.yeridu-com.pages.dev). Verified live on yeridu.com and through mariomoralesgomez.com.

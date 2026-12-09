@@ -60,6 +60,21 @@ sections:
           </p>
         </div>
 
+        <!-- THRIVE-Belize flash-talk video, APHA 2026 (copied from github.com/yeridu/THRIVE-Belize-APHA2026, video/THRIVE-Belize_APHA2026_flash-talk.mp4) -->
+        <div style="margin-top: 48px; padding-top: 32px; border-top: 1px solid #e8ebe8; text-align: center;">
+          <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: #4a7c59;">APHA 2026 &middot; Poster flash talk</span>
+          <h3 style="font-size: 1.15rem; color: #2d3748; margin: 12px 0 8px; font-weight: 500;">How AI Agents Helped Us Build the THRIVE-Belize Curriculum</h3>
+          <p style="color: #718096; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Mario Morales, Aimee Slagle, and Gabriela Valdez &middot; University of Arizona &middot; with Toledo Community College and Hillside Health Care, Belize</p>
+          <div style="border-radius: 8px; overflow: hidden; background: #000;">
+            <video controls playsinline preload="metadata" poster="/project/thrive-belize-apha2026/poster.jpg" aria-label="Flash-talk video: How AI Agents Helped Us Build the THRIVE-Belize Curriculum" style="width: 100%; height: auto; max-height: none; aspect-ratio: 16 / 9; display: block;">
+              <source src="/project/thrive-belize-apha2026/flash-talk.mp4" type="video/mp4">
+              Your browser cannot play this video. <a href="/project/thrive-belize-apha2026/flash-talk.mp4">Download the video (MP4)</a>.
+            </video>
+          </div>
+          <p style="color: #718096; font-size: 0.85rem; line-height: 1.6; margin-top: 10px;">Flash talk, about 4.5 minutes, narrated by Aimee Slagle. AI tools assisted in preparing the video slides; the authors verified all content.</p>
+          <p style="font-size: 0.9rem; margin-top: 8px;"><a href="https://yeridu.github.io/THRIVE-Belize-APHA2026/" style="color: #4a7c59;">Poster, abstract, and accessible handout &rarr;</a></p>
+        </div>
+
         </div>
     design:
       columns: "1"
