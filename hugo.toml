@@ -56,48 +56,49 @@ removePathAccents = true
 # Each [[menu.main]] entry creates one menu item
 #
 # - name: What users see
-# - url: Where clicking takes them (# means same page section)
+# - url: Where clicking takes them (each heading opens its own page, e.g. /research/
+#        is built from content/research/_index.md)
 # - weight: Order (lower numbers appear first)
 # -----------------------------------------------------------------------------
 
 [[menu.main]]
   name = "Home"
-  url = "#about"
+  url = "/"
   weight = 10
 
 [[menu.main]]
   name = "Research"
-  url = "#research"
+  url = "/research/"
   weight = 20
 
 [[menu.main]]
   name = "Publications"
-  url = "#publications"
+  url = "/publications/"
   weight = 30
 
 [[menu.main]]
   name = "Journey"
-  url = "#experience"
+  url = "/journey/"
   weight = 40
 
 [[menu.main]]
   name = "Forthcoming"
-  url = "#fieldwork"
+  url = "/forthcoming/"
   weight = 50
 
 [[menu.main]]
   name = "Project"
-  url = "#teaching"
+  url = "/vision/"
   weight = 60
 
 [[menu.main]]
   name = "Blog"
-  url = "#blog"
+  url = "/blog/"
   weight = 65
 
 [[menu.main]]
   name = "Contact"
-  url = "#contact"
+  url = "/contact/"
   weight = 70
 
 # -----------------------------------------------------------------------------
