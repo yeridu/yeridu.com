@@ -74,7 +74,7 @@ links:
     url: "video.mp4"
 
 # PDF file (in same folder)
-url_pdf: "paper.pdf"
+url_pdf: "/publication/morales-narcomenudeo-laws-2020/paper.pdf"
 ---
 
 ## Plain Language Summary

@@ -1,4 +1,4 @@
-#Mario Morales, PhD Candidate
+#Mario Morales, PhD
 
 Mel & Enid Zuckerman College of Public Health | University of Arizona
 Tucson, AZ

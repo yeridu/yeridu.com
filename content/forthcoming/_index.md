@@ -17,7 +17,7 @@ sections:
     id: coming-soon
     content:
       title: <span style="color:#c65d3b">Coming Soon</span>
-      subtitle: Forthcoming Research in collaboration with <a href="https://nvt.org.za/programmes/marine-and-coastal-programme/" style="color:#4a7c59;">NTV South Africa</a>
+      subtitle: Forthcoming Research in collaboration with <a href="https://nvt.org.za/programmes/marine-and-coastal-programme/" style="color:#4a7c59;">NVT South Africa</a>
       text: |
         <div style="max-width: 1000px; margin: 0 auto;">
 
@@ -82,7 +82,7 @@ sections:
 
         <!-- Card 2: Belize PDV -->
         <div style="background: #ffffff; padding: 28px; border-radius: 8px; border: 1px solid #40E0D0;">
-          <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: #4a7c59;">In Progress</span>
+          <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: #4a7c59;">Submitted</span>
           <h3 style="font-size: 1rem; color: #2d3748; margin: 12px 0; font-weight: 500;">Physical Domestic Violence Justification in Belize (MICS5)</h3>
 
           <p style="font-size: 0.85rem; color: #4a5568; margin-bottom: 12px; font-weight: 500;">Why it matters</p>

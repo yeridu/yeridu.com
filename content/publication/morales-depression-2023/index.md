@@ -69,7 +69,7 @@ links:
     url: "video.mp4"
 
 # PDF file (in same folder)
-url_pdf: "paper.pdf"
+url_pdf: "/publication/morales-depression-2023/paper.pdf"
 ---
 
 ## Plain Language Summary

@@ -80,7 +80,7 @@ links:
     url: "video.mp4"
 
 # PDF file (in same folder)
-url_pdf: "paper.pdf"
+url_pdf: "/publication/morales-extrajudicial-arrests-2018/paper.pdf"
 ---
 
 ## Plain Language Summary

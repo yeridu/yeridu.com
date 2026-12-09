@@ -37,7 +37,7 @@ font_size = "M"
     # Site name for search engines
     site_name = "Mario Morales - Health Behavior Researcher"
     # Brief description for search results (keep under 160 characters)
-    description = "PhD Candidate studying violence prevention, substance use, and mental health among adolescents using mixed methods across US, Mexico, and Belize."
+    description = "Postdoctoral researcher studying violence prevention, substance use, and mental health among adolescents using mixed methods across US, Mexico, and Belize."
 
   [marketing.analytics]
     # TODO(MARIO): Add Google Analytics ID if you want to track visitors

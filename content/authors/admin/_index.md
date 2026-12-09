@@ -27,7 +27,7 @@ last_name: Morales
 superuser: true
 
 # Your role/position (appears under your name)
-role: PhD Candidate in Health Behavior & Health Promotion
+role: Postdoctoral Research Associate I
 
 # Organizations you're affiliated with
 # You can list multiple organizations
@@ -231,7 +231,7 @@ highlight_name: true
 
 ## About Me
 
-I am a PhD Candidate at the University of Arizona's Mel & Enid Zuckerman College of Public Health, specializing in **Health Behavior and Health Promotion**. My research bridges **ethnographic methods with computational approaches** to understand and prevent gender-based violence, substance use, and mental health challenges among adolescents.
+I am a Postdoctoral Research Associate I in the Department of Health Promotion Sciences at the University of Arizona's Mel & Enid Zuckerman College of Public Health, where I earned my PhD in **Health Behavior and Health Promotion**. My research bridges **ethnographic methods with computational approaches** to understand and prevent gender-based violence, substance use, and mental health challenges among adolescents.
 
 ### The "Unicorn" Skillset
 
@@ -243,11 +243,10 @@ My work spans **four countries** (Mexico, United States, Belize, South Africa) a
 
 ### Current Focus
 
-I am completing my PhD with ongoing projects examining:
+Projects from my PhD and postdoctoral work examine:
 - **Systematic Review**: Examining effectiveness of RCT preventing both dating violence and substance use among adolescents
 - **Green Dot Study**: Testing whether Green Dot reduced alcohol-related sexual assault victim-blaming attitudes (AR-SAVB), substance-related SV victimization and perpetration, and whether changes in AR-SAVB mediated SV outcomes.
 - **YRBS Opioids Study**: Examining risk factors for non-medical prescription opioid use among U.S. youth
 - **NVDRS Pregnancy Study**: Using NLP to analyze narratives of women who died during pregnancy/postpartum due to homicide, suicide or overdose after IPV exposure
 - **Belize TCC Project**: Designing a life-skills intervention for adolescents in Southern Belize
 
-*Expected graduation: May 2026*

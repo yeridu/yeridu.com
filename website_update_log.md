@@ -54,15 +54,32 @@ Purpose: a record of how the website is built and published, and of each update,
 7. Check the live site: open https://yeridu.com and https://mariomoralesgomez.com and look at the pages you changed. The first request to a new page can show an old cached result for a few seconds after publishing; reload before concluding something is wrong.
 8. Save the source to GitHub: git add (the changed files), git commit -m "short description", git push.
 
-**5. Known issues not yet fixed (found 9 December 2026)**
+**5. Known issues and open questions (updated 9 December 2026, second update)**
 
-- On the individual publication pages and on the tag and category list pages (47 links in total), the theme's PDF and Video buttons point to /paper.pdf and /video.mp4 at the root of the site, which do not exist. Cause: the publication front matter says url_pdf: "paper.pdf" (and similar), and the theme reads that as a root address. These links were already broken before 9 December 2026. A likely fix is to write the full path, for example url_pdf: "/publication/morales-depression-2023/paper.pdf", one publication at a time, then check each button.
-- Text still saying "PhD Candidate": the author profile (content/authors/admin/_index.md, role field), the search-engine description in config/_default/params.toml, and the GitHub profile page (repository yeridu/yeridu).
-- The Forthcoming page subtitle says "NTV South Africa"; the organization is the Nature's Valley Trust (NVT).
-- The Belize card on the Forthcoming page is labelled In Progress, while the CV lists that paper as submitted to Violence Against Women.
-- Room number: the Contact page uses A219BB as requested; the cover letter (Morales_CoverLetter_v6.docx) says A219B. One of the two should be confirmed.
 - The AJPH research brief (Wallace et al., 2026) DOI 10.2105/AJPH.2026.308727 did not resolve at doi.org on 9 December 2026, so the Journey page links to the PubMed record (PMID 42784787). When the DOI works, the link can be switched.
-- The Wrangler tool on this computer is version 4.58.0; version 4.172.1 is available. It worked for this update.
+- CV.md (an old CV copy at the top of this repository, not used by the website) contains phone numbers and the repository yeridu/yeridu.com is public. Decision pending on whether to delete it.
+- Spanish cover letter (Morales_CoverLetter_v6_ES.docx) still says room A219B; the confirmed room is A219BB. Decision pending.
+- Presentation repositories that still say "PhD Candidate" because they record talks given before the PhD was completed: yeridu/jobmarket-presentation-2026 (README and slide page), yeridu/jobmarket-presentation-leiden-2026 (README), yeridu/THRIVE-Belize-GuestLecture (slide page). Left unchanged pending a decision.
+- The Wrangler tool on this computer is version 4.58.0; version 4.172.1 is available. It worked for both updates on 9 December 2026.
+- Fixed on 9 December 2026 (second update): the 47 broken PDF and Video buttons; all "PhD Candidate" text on the website; NTV changed to NVT; Belize card set to Submitted; room number confirmed as A219BB.
+
+**5a. Rule for publication buttons**
+
+- In content/publication/(name)/index.md, always write file addresses in full, starting with /publication/(name)/, for example url_pdf: "/publication/morales-depression-2023/paper.pdf". A short address such as "paper.pdf" or "video.mp4" makes the theme point the button to the root of the site, where the file does not exist.
+- After a build, every internal link in public/ should point to a file that exists (the 9 December 2026 check counted 3,025 links and found 0 broken).
+
+**5b. Checklist when the job title or status changes**
+
+On 9 December 2026 the title appeared in each of these places:
+- Website home page: content/_index.md (lines under the name).
+- Author profile: content/authors/admin/_index.md (role field, About Me text, Current Focus section).
+- Search-engine description: config/_default/params.toml (marketing.seo.description, under 160 characters).
+- Contact page: content/contact/_index.md (availability sentence and location).
+- CV page: regenerate from the Word CV with scripts/build_cv_page.py.
+- Project notes: CLAUDE.md (User Preferences), SETUP_INSTRUCTIONS.md (example), webpage_content_guide.md, webpage_manual.md.
+- GitHub profile page: repository yeridu/yeridu, file README.md (local folder C:\Users\yerid\Documents\01_Projects\yeridu-profile).
+- Study repositories whose README states a paper's status (for example yeridu/nmpou, local folder C:\Users\yerid\Documents\01_Projects\nmpou\repo_build\nmpou). Pull before editing: on 9 December 2026 that local copy was 10 commits behind GitHub.
+- Search method used: every tracked file in each local repository whose GitHub address contains yeridu, searched for "PhD Candidate", "Graduating May 2026" and "job market".
 
 **6. Update history**
 
@@ -75,3 +92,14 @@ Purpose: a record of how the website is built and published, and of each update,
 - Changed files: content/_index.md, content/cv/_index.md, hugo.toml.
 - Backup of the previous build (the version that was live before this update): C:\Users\yerid\AppData\Local\Temp\claude\s\073598648156\scratchpad\public_backup_20261209 (temporary folder; it may be cleared by Windows). The previous live version also remains available in Cloudflare as deployment 19bd2056 and can be restored from the Cloudflare dashboard (Workers and Pages, yeridu-com, Deployments, Rollback).
 - Details of each item and how it was checked: website_update_report_v1.md.
+
+**9 December 2026 -- second update (follow-up requests)**
+
+- Cover letter: Morales_CoverLetter_v6.docx, room A219B corrected to A219BB (the only change in the document; the previous file is backed up in the session scratchpad folder coverletter_backup).
+- Publication buttons: 7 front-matter lines in content/publication (six url_pdf lines and the diabetes video link) now use full addresses. Broken internal links: 47 before, 0 after. All 18 PDF, audio and video buttons on the six publication pages return 200 live.
+- PhD Candidate removed: content/authors/admin/_index.md (role, About Me, Current Focus, expected-graduation line), config/_default/params.toml (SEO description), CV.md heading, SETUP_INSTRUCTIONS.md example, CLAUDE.md, webpage_content_guide.md and webpage_manual.md (both also received a read-first note about the new page layout). Live scan of all 114 pages: no "PhD Candidate", "Graduating May 2026" or "Expected graduation" remains.
+- Forthcoming page: NTV South Africa changed to NVT South Africa; Belize card label changed from In Progress to Submitted.
+- GitHub profile (yeridu/yeridu, commit 50b032c): headline Postdoctoral Researcher; Education lists Postdoctoral Research Associate I (2026-present) and PhD (2026); job-market sentence removed.
+- nmpou repository (yeridu/nmpou, commit 969175b): README now states the article is published (Pediatrics Open Science 2(3):1-13, 2026; doi 10.1542/pedsos.2026-001614; PMID 42979259; PMCID PMC13730214), with APA and BibTeX for the published title, checked against PubMed and Crossref. Code and submitted abstract unchanged.
+- CLAUDE.md: hosting corrected to Cloudflare Pages, publishing commands added, note that git push does not publish, and a rule to read this log before any website update.
+- Cloudflare Pages deployment e6ca1c0b (https://e6ca1c0b.yeridu-com.pages.dev).

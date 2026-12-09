@@ -197,9 +197,9 @@ This is YOUR identity on the site. Edit this file to update:
 **Example edit:**
 ```yaml
 # Find this line:
-role: PhD Candidate in Health Behavior & Health Promotion
+role: Postdoctoral Research Associate I
 
-# Change it to (for example, after you graduate):
+# Change it to (for example, after a new appointment):
 role: Assistant Professor of Public Health
 ```
 

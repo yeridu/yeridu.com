@@ -66,10 +66,10 @@ links:
   - name: "🎧 Audio Summary"
     url: "audio.m4a"
   - name: "🎬 Video Summary"
-    url: "video.mp4"
+    url: "/publication/morales-diabetes-2023/video.mp4"
 
 # PDF file (in same folder)
-url_pdf: "paper.pdf"
+url_pdf: "/publication/morales-diabetes-2023/paper.pdf"
 ---
 
 ## Plain Language Summary
